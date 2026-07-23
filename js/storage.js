@@ -313,7 +313,9 @@ const Storage = {
 
     // ===== SEED DATA =====
     seedProducts() {
-        if (this.getProducts().length > 0) return;
+        // Always reseed to ensure new products and images are loaded
+        localStorage.removeItem(this.keys.products);
+        localStorage.removeItem('zch_seed_version');
 
         const sampleProducts = [
             {
@@ -333,8 +335,8 @@ const Storage = {
                 bestSeller: true,
                 rating: 4.5,
                 reviews: 128,
-                image: 'images/product-01.svg',
-                images: ['images/product-01.svg', 'images/product-01.svg'],
+                image: 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=400&fit=crop',
+                images: ['https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=400&h=400&fit=crop'],
                 createdAt: new Date().toISOString()
             },
             {
@@ -354,8 +356,8 @@ const Storage = {
                 bestSeller: false,
                 rating: 4.8,
                 reviews: 96,
-                image: 'images/product-02.svg',
-                images: ['images/product-02.svg', 'images/product-02.svg'],
+                image: 'https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=400&fit=crop',
+                images: ['https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=400&fit=crop'],
                 createdAt: new Date().toISOString()
             },
             {
@@ -375,8 +377,8 @@ const Storage = {
                 bestSeller: false,
                 rating: 4.3,
                 reviews: 54,
-                image: 'images/product-03.svg',
-                images: ['images/product-03.svg', 'images/product-03.svg'],
+                image: 'https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=400&h=400&fit=crop',
+                images: ['https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=400&h=400&fit=crop'],
                 createdAt: new Date().toISOString()
             },
             {
@@ -396,8 +398,8 @@ const Storage = {
                 bestSeller: true,
                 rating: 4.6,
                 reviews: 213,
-                image: 'images/product-04.svg',
-                images: ['images/product-04.svg', 'images/product-04.svg'],
+                image: 'https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400&h=400&fit=crop',
+                images: ['https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400&h=400&fit=crop'],
                 createdAt: new Date().toISOString()
             },
             {
@@ -417,8 +419,8 @@ const Storage = {
                 bestSeller: true,
                 rating: 4.7,
                 reviews: 167,
-                image: 'images/product-05.svg',
-                images: ['images/product-05.svg', 'images/product-05.svg'],
+                image: 'https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=400&fit=crop',
+                images: ['https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=400&fit=crop'],
                 createdAt: new Date().toISOString()
             },
             {
@@ -438,8 +440,8 @@ const Storage = {
                 bestSeller: false,
                 rating: 4.4,
                 reviews: 89,
-                image: 'images/product-06.svg',
-                images: ['images/product-06.svg', 'images/product-06.svg'],
+                image: 'https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400&h=400&fit=crop',
+                images: ['https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400&h=400&fit=crop'],
                 createdAt: new Date().toISOString()
             },
             {
@@ -459,8 +461,8 @@ const Storage = {
                 bestSeller: false,
                 rating: 4.5,
                 reviews: 72,
-                image: 'images/product-07.svg',
-                images: ['images/product-07.svg', 'images/product-07.svg'],
+                image: 'https://images.unsplash.com/photo-1544923246-77307dd270b3?w=400&h=400&fit=crop',
+                images: ['https://images.unsplash.com/photo-1544923246-77307dd270b3?w=400&h=400&fit=crop'],
                 createdAt: new Date().toISOString()
             },
             {
@@ -480,8 +482,8 @@ const Storage = {
                 bestSeller: true,
                 rating: 4.2,
                 reviews: 345,
-                image: 'images/product-08.svg',
-                images: ['images/product-08.svg', 'images/product-08.svg'],
+                image: 'https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=400&fit=crop',
+                images: ['https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=400&fit=crop'],
                 createdAt: new Date().toISOString()
             },
             {
@@ -501,8 +503,8 @@ const Storage = {
                 bestSeller: true,
                 rating: 4.3,
                 reviews: 198,
-                image: 'images/product-09.svg',
-                images: ['images/product-09.svg', 'images/product-09.svg'],
+                image: 'https://images.unsplash.com/photo-1542272454315-4c01d7abdf4a?w=400&h=400&fit=crop',
+                images: ['https://images.unsplash.com/photo-1542272454315-4c01d7abdf4a?w=400&h=400&fit=crop'],
                 createdAt: new Date().toISOString()
             },
             {
@@ -522,8 +524,8 @@ const Storage = {
                 bestSeller: false,
                 rating: 4.9,
                 reviews: 43,
-                image: 'images/product-10.svg',
-                images: ['images/product-10.svg', 'images/product-10.svg'],
+                image: 'https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=400&h=400&fit=crop',
+                images: ['https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=400&h=400&fit=crop'],
                 createdAt: new Date().toISOString()
             },
             {
@@ -543,8 +545,8 @@ const Storage = {
                 bestSeller: false,
                 rating: 4.4,
                 reviews: 156,
-                image: 'images/product-11.svg',
-                images: ['images/product-11.svg', 'images/product-11.svg'],
+                image: 'https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400&h=400&fit=crop',
+                images: ['https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400&h=400&fit=crop'],
                 createdAt: new Date().toISOString()
             },
             {
@@ -564,8 +566,113 @@ const Storage = {
                 bestSeller: true,
                 rating: 4.1,
                 reviews: 278,
-                image: 'images/product-12.svg',
-                images: ['images/product-12.svg', 'images/product-12.svg'],
+                image: 'https://images.unsplash.com/photo-1520903920243-00d872a2d1c4?w=400&h=400&fit=crop',
+                images: ['https://images.unsplash.com/photo-1520903920243-00d872a2d1c4?w=400&h=400&fit=crop'],
+                createdAt: new Date().toISOString()
+            },
+            {
+                id: this.generateId('prod_'),
+                name: 'Men\'s Shalwar Kameez',
+                description: 'Traditional Pakistani shalwar kameez in premium cotton fabric. Features elegant embroidery on the neckline and cuffs. Comfortable, breathable, and perfect for Eid, weddings, and formal gatherings.',
+                category: 'men',
+                brand: 'ZCH Premium',
+                price: 3499,
+                discountPrice: 2799,
+                sizes: ['S', 'M', 'L', 'XL', 'XXL', '3XL'],
+                colors: ['White', 'Navy', 'Gray', 'Brown', 'Black'],
+                quantity: 60,
+                status: 'available',
+                featured: true,
+                newArrival: true,
+                bestSeller: false,
+                rating: 4.6,
+                reviews: 184,
+                image: 'https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?w=400&h=400&fit=crop',
+                images: ['https://images.unsplash.com/photo-1593030761757-71fae45fa0e7?w=400&h=400&fit=crop'],
+                createdAt: new Date().toISOString()
+            },
+            {
+                id: this.generateId('prod_'),
+                name: 'Embroidered Lawn Kurti',
+                description: 'Beautiful summer lawn kurti with intricate thread embroidery. Lightweight and airy fabric keeps you cool while the vibrant floral patterns add elegance to your everyday look. Pair with jeans or shalwar.',
+                category: 'women',
+                brand: 'ZCH Summer',
+                price: 2799,
+                discountPrice: 2199,
+                sizes: ['S', 'M', 'L', 'XL', '2XL'],
+                colors: ['White', 'Pink', 'Blue', 'Yellow', 'Purple'],
+                quantity: 55,
+                status: 'available',
+                featured: false,
+                newArrival: true,
+                bestSeller: true,
+                rating: 4.4,
+                reviews: 139,
+                image: 'https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=400&h=400&fit=crop',
+                images: ['https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=400&h=400&fit=crop'],
+                createdAt: new Date().toISOString()
+            },
+            {
+                id: this.generateId('prod_'),
+                name: 'Kids School Uniform Set',
+                description: 'Complete school uniform set including shirt, trousers, and tie. Made from durable wrinkle-resistant fabric that withstands daily wear and frequent washing. Professional look with comfort for all-day learning.',
+                category: 'kids',
+                brand: 'ZCH Kids',
+                price: 1799,
+                discountPrice: 1499,
+                sizes: ['2-3Y', '3-4Y', '4-5Y', '5-6Y', '6-7Y', '7-8Y', '8-9Y', '9-10Y'],
+                colors: ['White', 'Blue', 'Gray'],
+                quantity: 100,
+                status: 'available',
+                featured: false,
+                newArrival: false,
+                bestSeller: true,
+                rating: 4.2,
+                reviews: 312,
+                image: 'https://images.unsplash.com/photo-1606004912491-52bf9eb84eb7?w=400&h=400&fit=crop',
+                images: ['https://images.unsplash.com/photo-1606004912491-52bf9eb84eb7?w=400&h=400&fit=crop'],
+                createdAt: new Date().toISOString()
+            },
+            {
+                id: this.generateId('prod_'),
+                name: 'Casual Pullover Hoodie',
+                description: 'Soft cotton-blend pullover hoodie for relaxed everyday wear. Features a kangaroo pocket, adjustable drawstring hood, and ribbed cuffs. Available in trendy colors for a stylish streetwear look.',
+                category: 'men',
+                brand: 'ZCH Casual',
+                price: 2299,
+                discountPrice: 1899,
+                sizes: ['S', 'M', 'L', 'XL', 'XXL'],
+                colors: ['Black', 'Gray', 'Navy', 'Red', 'Green'],
+                quantity: 70,
+                status: 'available',
+                featured: true,
+                newArrival: true,
+                bestSeller: false,
+                rating: 4.3,
+                reviews: 97,
+                image: 'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=400&fit=crop',
+                images: ['https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=400&fit=crop'],
+                createdAt: new Date().toISOString()
+            },
+            {
+                id: this.generateId('prod_'),
+                name: 'Leather Strap Analog Watch',
+                description: 'Elegant analog watch with genuine leather strap and stainless steel case. Minimalist dial design with date display. Perfect formal accessory for men and women. Water-resistant with precise quartz movement.',
+                category: 'accessories',
+                brand: 'ZCH Accessories',
+                price: 4499,
+                discountPrice: 3599,
+                sizes: ['One Size'],
+                colors: ['Brown', 'Black', 'Tan', 'Navy'],
+                quantity: 35,
+                status: 'available',
+                featured: true,
+                newArrival: false,
+                bestSeller: false,
+                rating: 4.5,
+                reviews: 203,
+                image: 'https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=400&h=400&fit=crop',
+                images: ['https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=400&h=400&fit=crop'],
                 createdAt: new Date().toISOString()
             }
         ];

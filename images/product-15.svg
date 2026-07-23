@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8F5E9"/>
+      <stop offset="100%" style="stop-color:#C8E6C9"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF"/>
+      <stop offset="100%" style="stop-color:#F5F5F5"/>
+    </linearGradient>
+    <linearGradient id="trouserGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A237E"/>
+      <stop offset="100%" style="stop-color:#0D1542"/>
+    </linearGradient>
+    <linearGradient id="tieGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D32F2F"/>
+      <stop offset="100%" style="stop-color:#B71C1C"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD54F"/>
+      <stop offset="100%" style="stop-color:#FFC107"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="2" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect x="30" y="30" width="540" height="540" rx="12" fill="#FFF" filter="url(#shadow)"/>
+  
+  <!-- Shirt -->
+  <g transform="translate(300,235)">
+    <path d="M-70,-110 L-75,60 L-65,140 L65,140 L75,60 L70,-110 Z" fill="url(#shirtGrad)" stroke="#D0D0D0" stroke-width="1.2"/>
+    <!-- Collar -->
+    <path d="M-25,-120 L-12,-100 L0,-90 L12,-100 L25,-120 L10,-130 Q0,-122 -10,-130 Z" fill="#FAFAFA" stroke="#CCC" stroke-width="0.8"/>
+    <!-- Tie -->
+    <path d="M-8,-95 L8,-95 L10,-20 L0,10 L-10,-20 Z" fill="url(#tieGrad)"/>
+    <!-- Tie knot -->
+    <path d="M-10,-95 L10,-95 L8,-80 L-8,-80 Z" fill="#B71C1C"/>
+    <!-- Short sleeves -->
+    <path d="M-70,-110 L-100,-70 L-95,-20 L-75,30 Z" fill="url(#shirtGrad)" stroke="#D0D0D0" stroke-width="0.8"/>
+    <path d="M70,-110 L100,-70 L95,-20 L75,30 Z" fill="url(#shirtGrad)" stroke="#D0D0D0" stroke-width="0.8"/>
+    <!-- Buttons -->
+    <circle cx="0" cy="-55" r="2.5" fill="#E0E0E0" stroke="#CCC" stroke-width="0.5"/>
+    <circle cx="0" cy="-30" r="2.5" fill="#E0E0E0" stroke="#CCC" stroke-width="0.5"/>
+    <circle cx="0" cy="-5" r="2.5" fill="#E0E0E0" stroke="#CCC" stroke-width="0.5"/>
+    <!-- School badge on pocket -->
+    <rect x="-30" y="-45" width="22" height="18" rx="3" fill="url(#badgeGrad)"/>
+    <text x="-19" y="-33" font-family="Arial, sans-serif" font-size="7" fill="#333" text-anchor="middle" font-weight="bold">SCHOOL</text>
+  </g>
+  
+  <!-- Trousers -->
+  <g transform="translate(300,395)">
+    <path d="M-70,-15 L-60,30 L-55,145 Q-40,150 -25,145 L-20,50 Q-15,20 0,12 Q15,20 20,50 L25,145 Q40,150 55,145 L60,30 L70,-15 Z" fill="url(#trouserGrad)" stroke="#0D1542" stroke-width="1"/>
+    <!-- Crease lines -->
+    <path d="M-35,20 Q-30,80 -25,135" fill="none" stroke="#1A237E" stroke-width="0.8" opacity="0.5"/>
+    <path d="M35,20 Q30,80 25,135" fill="none" stroke="#1A237E" stroke-width="0.8" opacity="0.5"/>
+    <!-- Waistband -->
+    <rect x="-70" y="-18" width="140" height="12" rx="3" fill="#0D1542" stroke="#1A237E" stroke-width="0.8"/>
+    <!-- Belt loops -->
+    <rect x="-55" y="-16" width="3" height="10" rx="1" fill="#FFD54F"/>
+    <rect x="-3" y="-16" width="3" height="10" rx="1" fill="#FFD54F"/>
+    <rect x="52" y="-16" width="3" height="10" rx="1" fill="#FFD54F"/>
+  </g>
+  
+  <!-- Shoes -->
+  <g transform="translate(300,540)">
+    <path d="M-45,0 Q-50,10 -35,12 L-20,12 Q-10,12 -5,8 L0,0 Z" fill="#333"/>
+    <path d="M5,0 Q10,8 20,12 L35,12 Q50,10 45,0 Z" fill="#333"/>
+  </g>
+  
+  <!-- Label -->
+  <text x="300" y="555" font-family="Georgia, serif" font-size="18" fill="#888" text-anchor="middle" font-weight="bold">Kids School Uniform Set</text>
+  <text x="300" y="575" font-family="Arial, sans-serif" font-size="13" fill="#AAA" text-anchor="middle">Shirt • Tie • Trousers • Wrinkle-Free</text>
+</svg>

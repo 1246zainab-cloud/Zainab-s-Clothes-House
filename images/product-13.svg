@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F8F9FA"/>
+      <stop offset="100%" style="stop-color:#E9ECEF"/>
+    </linearGradient>
+    <linearGradient id="fabric" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF"/>
+      <stop offset="100%" style="stop-color:#F0F0F0"/>
+    </linearGradient>
+    <linearGradient id="shalwar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FAFAFA"/>
+      <stop offset="100%" style="stop-color:#E8E8E8"/>
+    </linearGradient>
+    <linearGradient id="embGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D4A843"/>
+      <stop offset="100%" style="stop-color:#B8922E"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="2" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <rect x="30" y="30" width="540" height="540" rx="12" fill="#FFF" filter="url(#shadow)"/>
+  <!-- Kameez (top/ shirt) body -->
+  <g transform="translate(300,260)">
+    <!-- Kameez body -->
+    <path d="M-100,-80 L-110,100 L-95,180 L95,180 L110,100 L100,-80 Z" fill="url(#fabric)" stroke="#D0D0D0" stroke-width="1.5"/>
+    <!-- Collar -->
+    <path d="M-35,-95 L-20,-70 L0,-55 L20,-70 L35,-95 L15,-105 Q0,-95 -15,-105 Z" fill="#FAFAFA" stroke="#CCC" stroke-width="1"/>
+    <!-- Neckline opening -->
+    <path d="M-20,-70 L0,-55 L20,-70" fill="none" stroke="#CCC" stroke-width="1.2"/>
+    <!-- Embroidery on neckline -->
+    <path d="M-15,-68 Q-10,-75 -5,-68" fill="none" stroke="url(#embGold)" stroke-width="1.5"/>
+    <path d="M5,-68 Q10,-75 15,-68" fill="none" stroke="url(#embGold)" stroke-width="1.5"/>
+    <circle cx="0" cy="-62" r="2.5" fill="#D4A843"/>
+    <!-- Embroidery on cuffs -->
+    <path d="M-100,-40 Q-95,-48 -90,-40" fill="none" stroke="url(#embGold)" stroke-width="1.2"/>
+    <path d="M90,-40 Q95,-48 100,-40" fill="none" stroke="url(#embGold)" stroke-width="1.2"/>
+    <circle cx="-95" cy="-43" r="1.5" fill="#D4A843"/>
+    <circle cx="95" cy="-43" r="1.5" fill="#D4A843"/>
+    <!-- Buttons -->
+    <circle cx="0" cy="-20" r="3" fill="#D4A843" stroke="#B8922E" stroke-width="0.5"/>
+    <circle cx="0" cy="10" r="3" fill="#D4A843" stroke="#B8922E" stroke-width="0.5"/>
+    <circle cx="0" cy="40" r="3" fill="#D4A843" stroke="#B8922E" stroke-width="0.5"/>
+    <!-- Chest pocket -->
+    <rect x="-30" y="-10" width="25" height="20" rx="2" fill="#F8F8F8" stroke="#D0D0D0" stroke-width="0.8"/>
+    <!-- Sleeves -->
+    <path d="M-100,-80 L-140,-30 L-135,60 L-110,100 Z" fill="url(#fabric)" stroke="#D0D0D0" stroke-width="1"/>
+    <path d="M100,-80 L140,-30 L135,60 L110,100 Z" fill="url(#fabric)" stroke="#D0D0D0" stroke-width="1"/>
+    <!-- Sleeve cuffs -->
+    <rect x="-145" y="45" width="35" height="18" rx="3" fill="#F0F0F0" stroke="#D0D0D0" stroke-width="0.8"/>
+    <rect x="110" y="45" width="35" height="18" rx="3" fill="#F0F0F0" stroke="#D0D0D0" stroke-width="0.8"/>
+  </g>
+  <!-- Shalwar (baggy trousers) -->
+  <g transform="translate(300,450)">
+    <path d="M-95,0 L-85,30 L-75,120 Q-60,130 -40,125 L-35,60 Q-30,30 0,20 Q30,30 35,60 L40,125 Q60,130 75,120 L85,30 L95,0 Z" fill="url(#shalwar)" stroke="#D0D0D0" stroke-width="1.2"/>
+    <!-- Folds/draping lines -->
+    <path d="M-60,40 Q-55,80 -50,110" fill="none" stroke="#DDD" stroke-width="0.8"/>
+    <path d="M-30,35 Q-25,70 -20,100" fill="none" stroke="#DDD" stroke-width="0.8"/>
+    <path d="M20,100 Q25,70 30,35" fill="none" stroke="#DDD" stroke-width="0.8"/>
+    <path d="M50,110 Q55,80 60,40" fill="none" stroke="#DDD" stroke-width="0.8"/>
+    <!-- Waistband -->
+    <rect x="-95" y="-5" width="190" height="14" rx="4" fill="#F0F0F0" stroke="#D0D0D0" stroke-width="1"/>
+    <!-- Drawstring -->
+    <path d="M-10,4 Q0,12 10,4" fill="none" stroke="#CCC" stroke-width="1.5"/>
+  </g>
+  <!-- Label -->
+  <text x="300" y="555" font-family="Georgia, serif" font-size="18" fill="#888" text-anchor="middle" font-weight="bold">Men's Shalwar Kameez</text>
+  <text x="300" y="575" font-family="Arial, sans-serif" font-size="13" fill="#AAA" text-anchor="middle">Premium Cotton • Embroidery</text>
+</svg>
