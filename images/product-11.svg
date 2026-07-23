@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#F5F5F5"/>
+  <!-- Left shoe -->
+  <path d="M60 180 Q50 160 65 130 L80 110 Q90 100 100 110 L120 125 Q130 135 125 150 L115 180 Q100 190 85 190Z" fill="#1565C0"/>
+  <!-- Left sole -->
+  <path d="M60 180 Q55 185 65 188 Q80 192 105 190 L115 180 Q100 190 85 190Z" fill="#0D47A1"/>
+  <!-- Left lace -->
+  <path d="M75 120 L95 130" stroke="#FFF" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M78 128 L98 138" stroke="#FFF" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M82 136 L100 146" stroke="#FFF" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Left Nike-style swoosh -->
+  <path d="M90 150 Q105 145 115 158" fill="none" stroke="#FFF" stroke-width="2" opacity="0.5"/>
+  
+  <!-- Right shoe -->
+  <path d="M180 180 Q190 160 175 130 L160 110 Q150 100 140 110 L120 125 Q110 135 115 150 L125 180 Q140 190 155 190Z" fill="#1565C0" transform="scale(-1,1) translate(-300,0)"/>
+  <!-- Right sole -->
+  <path d="M180 180 Q185 185 175 188 Q160 192 135 190 L125 180 Q140 190 155 190Z" fill="#0D47A1" transform="scale(-1,1) translate(-300,0)"/>
+  <!-- Right lace -->
+  <path d="M225 120 L205 130" stroke="#FFF" stroke-width="1.5" stroke-linecap="round" transform="scale(-1,1) translate(-300,0)"/>
+  <path d="M222 128 L202 138" stroke="#FFF" stroke-width="1.5" stroke-linecap="round" transform="scale(-1,1) translate(-300,0)"/>
+  <path d="M218 136 L200 146" stroke="#FFF" stroke-width="1.5" stroke-linecap="round" transform="scale(-1,1) translate(-300,0)"/>
+  <!-- Right swoosh -->
+  <path d="M210 150 Q195 145 185 158" fill="none" stroke="#FFF" stroke-width="2" opacity="0.5" transform="scale(-1,1) translate(-300,0)"/>
+  
+  <!-- Text -->
+  <text x="150" y="270" font-family="Georgia, serif" font-size="12" fill="#999" text-anchor="middle">Sports Shoes</text>
+</svg>

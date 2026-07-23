@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#F5F5F5"/>
+  <!-- Left lens -->
+  <ellipse cx="115" cy="150" rx="60" ry="40" fill="#333" stroke="#C9A94E" stroke-width="3"/>
+  <ellipse cx="115" cy="150" rx="52" ry="33" fill="#222"/>
+  <!-- Right lens -->
+  <ellipse cx="185" cy="150" rx="60" ry="40" fill="#333" stroke="#C9A94E" stroke-width="3"/>
+  <ellipse cx="185" cy="150" rx="52" ry="33" fill="#222"/>
+  <!-- Bridge -->
+  <path d="M145 140 Q150 130 155 140" fill="none" stroke="#C9A94E" stroke-width="3"/>
+  <!-- Left arm -->
+  <path d="M55 145 L15 135 Q10 134 8 138" fill="none" stroke="#C9A94E" stroke-width="3" stroke-linecap="round"/>
+  <!-- Right arm -->
+  <path d="M245 145 L285 135 Q290 134 292 138" fill="none" stroke="#C9A94E" stroke-width="3" stroke-linecap="round"/>
+  <!-- Lens glare -->
+  <path d="M95 135 Q100 125 110 130" fill="none" stroke="#FFF" stroke-width="2" opacity="0.3"/>
+  <path d="M165 135 Q170 125 180 130" fill="none" stroke="#FFF" stroke-width="2" opacity="0.3"/>
+  <!-- Text -->
+  <text x="150" y="270" font-family="Georgia, serif" font-size="12" fill="#999" text-anchor="middle">Designer Sunglasses</text>
+</svg>

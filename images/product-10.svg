@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#1A1A1A"/>
+  <defs>
+    <linearGradient id="g10" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A1A1A"/>
+      <stop offset="50%" style="stop-color:#2D2D2D"/>
+      <stop offset="100%" style="stop-color:#1A1A1A"/>
+    </linearGradient>
+    <linearGradient id="g10a" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#C9A94E"/>
+      <stop offset="100%" style="stop-color:#A8892E"/>
+    </linearGradient>
+  </defs>
+  <!-- Gown body -->
+  <path d="M130 40 L115 80 L105 150 L80 270 L220 270 L195 150 L185 80 L170 40Z" fill="url(#g10)"/>
+  <!-- Bodice -->
+  <path d="M130 40 L115 80 L185 80 L170 40Z" fill="#2D2D2D"/>
+  <!-- Gold neckline -->
+  <path d="M130 40 Q150 55 170 40" fill="none" stroke="#C9A94E" stroke-width="2"/>
+  <!-- Gold embellishments -->
+  <circle cx="150" cy="110" r="4" fill="#C9A94E" opacity="0.8"/>
+  <circle cx="130" cy="120" r="3" fill="#C9A94E" opacity="0.6"/>
+  <circle cx="170" cy="120" r="3" fill="#C9A94E" opacity="0.6"/>
+  <circle cx="150" cy="130" r="3" fill="#C9A94E" opacity="0.5"/>
+  <circle cx="120" cy="140" r="2.5" fill="#C9A94E" opacity="0.4"/>
+  <circle cx="180" cy="140" r="2.5" fill="#C9A94E" opacity="0.4"/>
+  <!-- Gold vertical stripes -->
+  <line x1="140" y1="150" x2="120" y2="270" stroke="#C9A94E" stroke-width="0.5" opacity="0.2"/>
+  <line x1="150" y1="150" x2="150" y2="270" stroke="#C9A94E" stroke-width="0.5" opacity="0.2"/>
+  <line x1="160" y1="150" x2="180" y2="270" stroke="#C9A94E" stroke-width="0.5" opacity="0.2"/>
+  <!-- Hem -->
+  <path d="M80 260 L220 260" fill="none" stroke="#C9A94E" stroke-width="2.5" opacity="0.6"/>
+  <!-- Text -->
+  <text x="150" y="270" font-family="Georgia, serif" font-size="11" fill="#666" text-anchor="middle">Evening Gown</text>
+</svg>

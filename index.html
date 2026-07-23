@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zainab's Clothes House – Premium Clothing Store</title>
+    <meta name="description" content="Discover premium clothing at Zainab's Clothes House. Shop the latest trends in men, women, kids fashion and accessories.">
+    <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <span><i class="fas fa-phone"></i> +92 300 1234567</span>
+                <span><i class="fas fa-envelope"></i> info@zainabclothes.com</span>
+                <span><i class="fas fa-map-marker-alt"></i> Karachi, Pakistan</span>
+            </div>
+            <div class="top-bar-right">
+                <a href="login.html"><i class="fas fa-user"></i> My Account</a>
+                <a href="orders.html"><i class="fas fa-box"></i> Orders</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.svg" alt="Zainab's Clothes House" class="logo-img">
+                </a>
+
+                <nav class="nav-menu">
+                    <a href="index.html" class="active">Home</a>
+                    <a href="products.html">Shop</a>
+                    <a href="products.html?category=men">Men</a>
+                    <a href="products.html?category=women">Women</a>
+                    <a href="products.html?category=kids">Kids</a>
+                    <a href="products.html?category=accessories">Accessories</a>
+                </nav>
+
+                <div class="header-actions">
+                    <button class="header-action-btn" id="searchToggle" title="Search">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <a href="wishlist.html" class="header-action-btn" title="Wishlist">
+                        <i class="far fa-heart"></i>
+                        <span class="badge wishlist-badge">0</span>
+                    </a>
+                    <a href="cart.html" class="header-action-btn" title="Cart">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="badge cart-badge">0</span>
+                    </a>
+                    <button class="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Search Bar -->
+        <div class="search-bar" id="searchBar">
+            <div class="container">
+                <input type="text" id="searchInput" placeholder="Search for products, brands, categories..." onkeyup="if(event.key === 'Enter') window.location.href='products.html?search=' + this.value">
+                <button onclick="window.location.href='products.html?search=' + document.getElementById('searchInput').value">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- NAV OVERLAY -->
+    <div class="nav-overlay"></div>
+
+    <!-- HERO BANNER -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i> New Season Collection
+                </div>
+                <h1>Elevate Your <span class="highlight">Style</span> With Premium Fashion</h1>
+                <p>Discover the latest trends in fashion. From elegant formal wear to casual everyday style, find everything you need at Zainab's Clothes House.</p>
+                <div class="hero-buttons">
+                    <a href="products.html" class="btn btn-primary btn-lg">
+                        <i class="fas fa-shopping-bag"></i> Shop Now
+                    </a>
+                    <a href="products.html?category=women" class="btn btn-secondary btn-lg">
+                        <i class="fas fa-eye"></i> Explore Collection
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <span class="number">500+</span>
+                        <span class="label">Products</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="number">10K+</span>
+                        <span class="label">Happy Customers</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="number">50+</span>
+                        <span class="label">Brands</span>
+                    </div>
+                    <div class="hero-stat">
+                        <span class="number">4.9</span>
+                        <span class="label">Customer Rating</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-image-placeholder">
+                    <div class="icon">👗</div>
+                    <div class="text">Premium Fashion</div>
+                </div>
+                <div class="hero-float hero-float-1">
+                    <div class="float-icon">✨</div>
+                    <div class="float-text">
+                        <strong>New Arrivals</strong>
+                        Every Week
+                    </div>
+                </div>
+                <div class="hero-float hero-float-2">
+                    <div class="float-icon">🏆</div>
+                    <div class="float-text">
+                        <strong>Best Quality</strong>
+                        Premium Fabric
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Shop by Category</h2>
+                <p class="subtitle">Explore our wide range of clothing categories designed for every occasion</p>
+                <div class="gold-line"></div>
+            </div>
+            <div class="categories-grid">
+                <a href="products.html?category=men" class="category-card">
+                    <div class="cat-icon">👔</div>
+                    <h3>Men's Fashion</h3>
+                    <span>Premium suits, shirts & more</span>
+                </a>
+                <a href="products.html?category=women" class="category-card">
+                    <div class="cat-icon">👗</div>
+                    <h3>Women's Fashion</h3>
+                    <span>Elegant dresses, gowns & more</span>
+                </a>
+                <a href="products.html?category=kids" class="category-card">
+                    <div class="cat-icon">🧸</div>
+                    <h3>Kids' Collection</h3>
+                    <span>Comfortable & trendy outfits</span>
+                </a>
+                <a href="products.html?category=accessories" class="category-card">
+                    <div class="cat-icon">👜</div>
+                    <h3>Accessories</h3>
+                    <span>Bags, shoes, sunglasses & more</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="section" style="background:var(--gray-50);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Products</h2>
+                <p class="subtitle">Handpicked premium products just for you</p>
+                <div class="gold-line"></div>
+            </div>
+            <div class="products-grid" id="featuredProducts"></div>
+        </div>
+    </section>
+
+    <!-- NEW ARRIVALS -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>New Arrivals</h2>
+                <p class="subtitle">Be the first to wear the latest trends</p>
+                <div class="gold-line"></div>
+            </div>
+            <div class="products-grid" id="newArrivals"></div>
+        </div>
+    </section>
+
+    <!-- DISCOUNT BANNER -->
+    <section class="section">
+        <div class="container">
+            <div class="discount-banner">
+                <div class="discount-content">
+                    <div class="discount-tag">🔥 Limited Time Offer</div>
+                    <h2>Summer Sale<br>Up to 40% Off</h2>
+                    <p>Get amazing discounts on selected summer collection items. Don't miss out on these incredible deals!</p>
+                    <div class="discount-timer" id="countdownTimer">
+                        <div class="timer-item">
+                            <span class="number" id="days">00</span>
+                            <span class="label">Days</span>
+                        </div>
+                        <div class="timer-item">
+                            <span class="number" id="hours">00</span>
+                            <span class="label">Hours</span>
+                        </div>
+                        <div class="timer-item">
+                            <span class="number" id="minutes">00</span>
+                            <span class="label">Minutes</span>
+                        </div>
+                        <div class="timer-item">
+                            <span class="number" id="seconds">00</span>
+                            <span class="label">Seconds</span>
+                        </div>
+                    </div>
+                    <a href="products.html" class="btn btn-gold btn-lg">
+                        <i class="fas fa-tag"></i> Shop Sale
+                    </a>
+                </div>
+                <div class="discount-image">
+                    <div class="discount-placeholder">🏷️</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BEST SELLERS -->
+    <section class="section" style="background:var(--gray-50);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Best Sellers</h2>
+                <p class="subtitle">Our most popular products loved by customers</p>
+                <div class="gold-line"></div>
+            </div>
+            <div class="products-grid" id="bestSellers"></div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-truck"></i></div>
+                    <h4>Free Shipping</h4>
+                    <p>Free shipping on orders over Rs. 3,000</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-undo"></i></div>
+                    <h4>Easy Returns</h4>
+                    <p>7-day easy return policy</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h4>Secure Payment</h4>
+                    <p>100% secure checkout process</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                    <h4>24/7 Support</h4>
+                    <p>Dedicated customer support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section" style="background:var(--gray-50);">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Customers Say</h2>
+                <p class="subtitle">Trusted by thousands of happy customers</p>
+                <div class="gold-line"></div>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <blockquote>"Amazing quality clothes! The fabric is premium and the fit is perfect. I've been shopping here for months and never been disappointed."</blockquote>
+                    <div class="customer-info">
+                        <div class="customer-avatar">A</div>
+                        <div>
+                            <div class="customer-name">Ahmed Khan</div>
+                            <div class="customer-title">Regular Customer</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <blockquote>"Excellent shopping experience! The delivery was fast and the clothes look even better in person. Highly recommended!"</blockquote>
+                    <div class="customer-info">
+                        <div class="customer-avatar">S</div>
+                        <div>
+                            <div class="customer-name">Sara Ali</div>
+                            <div class="customer-title">Fashion Enthusiast</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <blockquote>"Great variety of kids clothes! My children love their new outfits. The quality is outstanding and prices are reasonable."</blockquote>
+                    <div class="customer-info">
+                        <div class="customer-avatar">F</div>
+                        <div>
+                            <div class="customer-name">Fatima Riaz</div>
+                            <div class="customer-title">Mother of Two</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Join Our Newsletter</h2>
+                <p>Subscribe to get special offers, free giveaways, and exclusive deals straight to your inbox.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); showNotification('Subscribed successfully!', 'success');">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit"><i class="fas fa-paper-plane"></i> Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <img src="images/logo.svg" alt="Zainab's Clothes House" class="logo-img">
+                    </a>
+                    <p>Zainab's Clothes House is your premier destination for quality fashion. We offer a wide range of clothing for men, women, and kids, along with stylish accessories. Our commitment is to provide premium quality products at affordable prices.</p>
+                    <div class="footer-social">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Shop All</a></li>
+                        <li><a href="products.html?category=men">Men</a></li>
+                        <li><a href="products.html?category=women">Women</a></li>
+                        <li><a href="products.html?category=kids">Kids</a></li>
+                        <li><a href="products.html?category=accessories">Accessories</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Customer Care</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">My Account</a></li>
+                        <li><a href="cart.html">Cart</a></li>
+                        <li><a href="wishlist.html">Wishlist</a></li>
+                        <li><a href="orders.html">My Orders</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Fashion Street, Clifton, Karachi, Pakistan</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <span>+92 300 1234567<br>+92 321 7654321</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>info@zainabclothes.com<br>support@zainabclothes.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Mon - Sat: 10:00 AM - 8:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Zainab's Clothes House. All rights reserved.</span>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa" title="Visa"></i>
+                    <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+                    <i class="fas fa-money-bill-wave" title="Cash on Delivery"></i>
+                    <i class="fas fa-university" title="Bank Transfer"></i>
+                    <i class="fas fa-mobile-alt" title="Mobile Wallet"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top"><i class="fas fa-chevron-up"></i></button>
+
+    <!-- SCRIPTS -->
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        // Load Featured Products
+        document.addEventListener('DOMContentLoaded', () => {
+            const products = Storage.getProducts();
+            
+            // Featured
+            const featuredContainer = document.getElementById('featuredProducts');
+            if (featuredContainer) {
+                const featured = products.filter(p => p.featured).slice(0, 4);
+                featuredContainer.innerHTML = featured.map(p => renderProductCard(p)).join('');
+            }
+            
+            // New Arrivals
+            const newArrivalsContainer = document.getElementById('newArrivals');
+            if (newArrivalsContainer) {
+                const newArrivals = products.filter(p => p.newArrival).slice(0, 4);
+                newArrivalsContainer.innerHTML = newArrivals.map(p => renderProductCard(p)).join('');
+            }
+            
+            // Best Sellers
+            const bestSellersContainer = document.getElementById('bestSellers');
+            if (bestSellersContainer) {
+                const bestSellers = products.filter(p => p.bestSeller).slice(0, 4);
+                bestSellersContainer.innerHTML = bestSellers.map(p => renderProductCard(p)).join('');
+            }
+            
+            // Countdown Timer
+            const countdownDate = new Date();
+            countdownDate.setDate(countdownDate.getDate() + 15);
+            
+            function updateCountdown() {
+                const now = new Date().getTime();
+                const diff = countdownDate.getTime() - now;
+                
+                if (diff <= 0) return;
+                
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+                
+                document.getElementById('days').textContent = String(days).padStart(2, '0');
+                document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+                document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+                document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+            }
+            
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+        });
+    </script>
+</body>
+</html>

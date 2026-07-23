@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#FFF3E0"/>
+  <defs>
+    <linearGradient id="g9" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1565C0"/>
+      <stop offset="100%" style="stop-color:#0D47A1"/>
+    </linearGradient>
+  </defs>
+  <!-- Left leg -->
+  <path d="M120 50 L105 170 L115 270 L150 270 L145 170 L130 80Z" fill="url(#g9)" opacity="0.9"/>
+  <!-- Right leg -->
+  <path d="M180 50 L195 170 L185 270 L150 270 L155 170 L170 80Z" fill="url(#g9)" opacity="0.7"/>
+  <!-- Waistband -->
+  <rect x="115" y="50" width="70" height="18" rx="5" fill="#0D47A1" stroke="#1565C0" stroke-width="1"/>
+  <!-- Belt loops -->
+  <rect x="125" y="53" width="4" height="14" rx="1" fill="#C9A94E"/>
+  <rect x="148" y="53" width="4" height="14" rx="1" fill="#C9A94E"/>
+  <rect x="171" y="53" width="4" height="14" rx="1" fill="#C9A94E"/>
+  <!-- Pockets -->
+  <path d="M120 90 L145 90 L145 115 Q132 108 120 115Z" fill="#0D47A1" stroke="#1565C0" stroke-width="0.8"/>
+  <path d="M180 90 L155 90 L155 115 Q168 108 180 115Z" fill="#0D47A1" stroke="#1565C0" stroke-width="0.8"/>
+  <!-- Stitching -->
+  <line x1="130" y1="80" x2="120" y2="170" stroke="#FFF" stroke-width="0.5" stroke-dasharray="4,3" opacity="0.3"/>
+  <line x1="170" y1="80" x2="180" y2="170" stroke="#FFF" stroke-width="0.5" stroke-dasharray="4,3" opacity="0.3"/>
+  <!-- Text -->
+  <text x="150" y="270" font-family="Georgia, serif" font-size="12" fill="#999" text-anchor="middle">Casual Jeans</text>
+</svg>

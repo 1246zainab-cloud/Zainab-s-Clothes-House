@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop – Zainab's Clothes House</title>
+    <meta name="description" content="Browse our complete collection of premium clothing and accessories.">
+    <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <span><i class="fas fa-phone"></i> +92 300 1234567</span>
+                <span><i class="fas fa-envelope"></i> info@zainabclothes.com</span>
+            </div>
+            <div class="top-bar-right">
+                <a href="login.html"><i class="fas fa-user"></i> My Account</a>
+                <a href="orders.html"><i class="fas fa-box"></i> Orders</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.svg" alt="Zainab's Clothes House" class="logo-img">
+                </a>
+                <nav class="nav-menu">
+                    <a href="index.html">Home</a>
+                    <a href="products.html" class="active">Shop</a>
+                    <a href="products.html?category=men">Men</a>
+                    <a href="products.html?category=women">Women</a>
+                    <a href="products.html?category=kids">Kids</a>
+                    <a href="products.html?category=accessories">Accessories</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="wishlist.html" class="header-action-btn" title="Wishlist">
+                        <i class="far fa-heart"></i>
+                        <span class="badge wishlist-badge">0</span>
+                    </a>
+                    <a href="cart.html" class="header-action-btn" title="Cart">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="badge cart-badge">0</span>
+                    </a>
+                    <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="nav-overlay"></div>
+
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+        <div class="container">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li>Shop All</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Our Collection</h1>
+            <p>Discover premium fashion for every occasion</p>
+        </div>
+    </div>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="section">
+        <div class="container">
+            <div class="products-header">
+                <div class="filters" id="categoryFilters">
+                    <button class="filter-btn active" data-category="all">All</button>
+                    <button class="filter-btn" data-category="men">Men</button>
+                    <button class="filter-btn" data-category="women">Women</button>
+                    <button class="filter-btn" data-category="kids">Kids</button>
+                    <button class="filter-btn" data-category="accessories">Accessories</button>
+                </div>
+                <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+                    <input type="text" id="searchInput" placeholder="Search products..." style="padding:10px 16px;border-radius:50px;border:1px solid var(--gray-200);font-size:0.9rem;min-width:220px;">
+                    <select id="priceRange" style="padding:10px 16px;border-radius:50px;border:1px solid var(--gray-200);font-size:0.9rem;background:white;">
+                        <option value="50000">All Prices</option>
+                        <option value="1000">Under Rs. 1,000</option>
+                        <option value="2000">Under Rs. 2,000</option>
+                        <option value="5000">Under Rs. 5,000</option>
+                        <option value="10000">Under Rs. 10,000</option>
+                    </select>
+                </div>
+            </div>
+            <div class="products-grid" id="productsContainer"></div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <img src="images/logo.svg" alt="Zainab's Clothes House" class="logo-img">
+                    </a>
+                    <p>Your premier destination for quality fashion. We offer a wide range of clothing for men, women, and kids, along with stylish accessories.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Shop All</a></li>
+                        <li><a href="products.html?category=men">Men</a></li>
+                        <li><a href="products.html?category=women">Women</a></li>
+                        <li><a href="products.html?category=kids">Kids</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Customer Care</h4>
+                    <ul class="footer-links">
+                        <li><a href="cart.html">Cart</a></li>
+                        <li><a href="wishlist.html">Wishlist</a></li>
+                        <li><a href="orders.html">My Orders</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i><span>Karachi, Pakistan</span></li>
+                        <li><i class="fas fa-phone"></i><span>+92 300 1234567</span></li>
+                        <li><i class="fas fa-envelope"></i><span>info@zainabclothes.com</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Zainab's Clothes House. All rights reserved.</span>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fas fa-money-bill-wave"></i>
+                    <i class="fas fa-university"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/products.js"></script>
+    <script>
+        // Override filter to also use price range dropdown
+        document.addEventListener('DOMContentLoaded', () => {
+            const priceRange = document.getElementById('priceRange');
+            if (priceRange) {
+                priceRange.addEventListener('change', filterProducts);
+            }
+        });
+
+        // Override filterProducts to use the dropdown
+        const originalFilter = filterProducts;
+        filterProducts = function() {
+            const container = document.getElementById('productsContainer');
+            if (!container) return;
+            
+            const products = Storage.getProducts();
+            const searchTerm = (document.getElementById('searchInput')?.value || '').toLowerCase();
+            const activeCategory = document.querySelector('.filter-btn.active')?.dataset?.category || 'all';
+            const maxPrice = parseInt(document.getElementById('priceRange')?.value) || 50000;
+            
+            const filtered = products.filter(product => {
+                if (activeCategory !== 'all' && product.category !== activeCategory) return false;
+                if (searchTerm) {
+                    const matchesSearch = 
+                        product.name.toLowerCase().includes(searchTerm) ||
+                        product.brand.toLowerCase().includes(searchTerm) ||
+                        product.description.toLowerCase().includes(searchTerm);
+                    if (!matchesSearch) return false;
+                }
+                const price = getDiscountedPrice(product);
+                if (price > maxPrice) return false;
+                return true;
+            });
+            
+            renderProducts(filtered, container);
+        };
+    </script>
+</body>
+</html>

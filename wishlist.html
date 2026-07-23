@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Wishlist – Zainab's Clothes House</title>
+    <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <style>
+        .wishlist-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:25px; }
+        .wishlist-item { background:white; border-radius:var(--radius-md); border:1px solid var(--gray-100); overflow:hidden; position:relative; transition:var(--transition); }
+        .wishlist-item:hover { box-shadow:var(--shadow-md); }
+        .wishlist-remove { position:absolute; top:12px; right:12px; width:32px;height:32px;border-radius:50%;background:white;display:flex;align-items:center;justify-content:center;border:none;cursor:pointer;color:var(--gray-400);box-shadow:var(--shadow-sm);z-index:2;transition:var(--transition); }
+        .wishlist-remove:hover { background:rgba(220,53,69,0.1);color:var(--danger); }
+        .wishlist-image { height:200px; background:var(--gray-50); display:flex;align-items:center;justify-content:center; font-size:4rem; }
+        .wishlist-info { padding:18px; }
+        .wishlist-category { font-size:0.75rem;color:var(--primary-gold);font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:4px; }
+        .wishlist-info h4 { font-size:1rem;margin-bottom:8px; }
+        .wishlist-info h4 a { color:var(--primary-black); }
+        .wishlist-info h4 a:hover { color:var(--primary-gold); }
+        .wishlist-price { display:flex;align-items:center;gap:10px;margin-bottom:10px; }
+        .wishlist-price .current { font-weight:700;font-size:1.1rem; }
+        .wishlist-price .original { font-size:0.85rem;color:var(--gray-400);text-decoration:line-through; }
+        .wishlist-info .btn { width:100%;justify-content:center;margin-top:12px; }
+    </style>
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <span><i class="fas fa-phone"></i> +92 300 1234567</span>
+                <span><i class="fas fa-envelope"></i> info@zainabclothes.com</span>
+            </div>
+            <div class="top-bar-right">
+                <a href="login.html"><i class="fas fa-user"></i> My Account</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.svg" alt="Zainab's Clothes House" class="logo-img">
+                </a>
+                <nav class="nav-menu">
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Shop</a>
+                </nav>
+                <div class="header-actions">
+                    <a href="wishlist.html" class="header-action-btn"><i class="fas fa-heart"></i><span class="badge wishlist-badge">0</span></a>
+                    <a href="cart.html" class="header-action-btn"><i class="fas fa-shopping-bag"></i><span class="badge cart-badge">0</span></a>
+                    <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="nav-overlay"></div>
+
+    <div class="breadcrumb">
+        <div class="container">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li>My Wishlist</li>
+            </ul>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>My Wishlist</h2>
+                <p class="subtitle">Your favorite items saved for later</p>
+                <div class="gold-line"></div>
+            </div>
+            <div id="wishlistContainer"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <span>&copy; 2026 Zainab's Clothes House. All rights reserved.</span>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/cart.js"></script>
+    <script>document.addEventListener('DOMContentLoaded', loadWishlistPage);</script>
+</body>
+</html>

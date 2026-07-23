@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#FFF8F0"/>
+  <defs>
+    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513"/>
+      <stop offset="100%" style="stop-color:#5D2E0C"/>
+    </linearGradient>
+  </defs>
+  <!-- Bag body -->
+  <rect x="80" y="100" width="140" height="120" rx="15" fill="url(#g4)"/>
+  <!-- Bag flap -->
+  <path d="M80 100 Q150 70 220 100 L220 130 Q150 110 80 130Z" fill="#A0522D"/>
+  <!-- Gold clasp -->
+  <circle cx="150" cy="135" r="8" fill="#C9A94E" stroke="#A8892E" stroke-width="1.5"/>
+  <circle cx="150" cy="135" r="3" fill="#A8892E"/>
+  <!-- Stitching line -->
+  <rect x="90" y="145" width="120" height="65" rx="8" fill="none" stroke="#C9A94E" stroke-width="0.8" stroke-dasharray="4,3" opacity="0.5"/>
+  <!-- Handles -->
+  <path d="M100 100 Q100 55 120 55" fill="none" stroke="#5D2E0C" stroke-width="6" stroke-linecap="round"/>
+  <path d="M200 100 Q200 55 180 55" fill="none" stroke="#5D2E0C" stroke-width="6" stroke-linecap="round"/>
+  <!-- Gold rivets -->
+  <circle cx="95" cy="100" r="3" fill="#C9A94E"/>
+  <circle cx="205" cy="100" r="3" fill="#C9A94E"/>
+  <!-- Text -->
+  <text x="150" y="270" font-family="Georgia, serif" font-size="12" fill="#999" text-anchor="middle">Leather Handbag</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#F5F0EB"/>
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF"/>
+      <stop offset="100%" style="stop-color:#F0F0F0"/>
+    </linearGradient>
+  </defs>
+  <!-- Shirt body -->
+  <path d="M100 80 L100 220 L200 220 L200 80 L170 60 L150 75 L130 60 L100 80Z" fill="url(#g1)" stroke="#DDD" stroke-width="1.5"/>
+  <!-- Collar -->
+  <path d="M130 60 L150 75 L170 60 L150 85Z" fill="#F8F8F8" stroke="#DDD" stroke-width="1"/>
+  <!-- Buttons -->
+  <circle cx="150" cy="115" r="3" fill="#C9A94E"/>
+  <circle cx="150" cy="145" r="3" fill="#C9A94E"/>
+  <circle cx="150" cy="175" r="3" fill="#C9A94E"/>
+  <!-- Pockets -->
+  <rect x="115" y="130" width="20" height="18" rx="2" fill="#F8F8F8" stroke="#DDD" stroke-width="0.8"/>
+  <!-- Cuffs -->
+  <rect x="100" y="205" width="35" height="15" rx="3" fill="#F0F0F0" stroke="#DDD" stroke-width="0.8"/>
+  <rect x="165" y="205" width="35" height="15" rx="3" fill="#F0F0F0" stroke="#DDD" stroke-width="0.8"/>
+  <!-- Text -->
+  <text x="150" y="270" font-family="Georgia, serif" font-size="12" fill="#999" text-anchor="middle">Classic White Shirt</text>
+</svg>

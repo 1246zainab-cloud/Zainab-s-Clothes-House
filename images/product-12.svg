@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#F5F5F5"/>
+  <defs>
+    <linearGradient id="g12" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9E9E9E"/>
+      <stop offset="100%" style="stop-color:#616161"/>
+    </linearGradient>
+  </defs>
+  <!-- Scarf main body -->
+  <path d="M100 80 Q110 70 150 75 Q190 70 200 80 L210 120 Q200 200 190 250 L180 260 Q170 250 175 220 Q180 180 190 120 L180 95 Q170 85 150 90 Q130 85 120 95 L110 120 Q120 180 125 220 Q130 250 120 260 L110 250 Q100 200 90 120Z" fill="url(#g12)"/>
+  <!-- Fringe top -->
+  <line x1="100" y1="80" x2="95" y2="60" stroke="#757575" stroke-width="2" stroke-linecap="round"/>
+  <line x1="110" y1="76" x2="107" y2="56" stroke="#757575" stroke-width="2" stroke-linecap="round"/>
+  <line x1="120" y1="74" x2="118" y2="54" stroke="#757575" stroke-width="2" stroke-linecap="round"/>
+  <line x1="130" y1="73" x2="129" y2="53" stroke="#757575" stroke-width="2" stroke-linecap="round"/>
+  <line x1="140" y1="74" x2="139" y2="54" stroke="#757575" stroke-width="2" stroke-linecap="round"/>
+  <line x1="150" y1="75" x2="150" y2="55" stroke="#757575" stroke-width="2" stroke-linecap="round"/>
+  <line x1="160" y1="74" x2="161" y2="54" stroke="#757575" stroke-width="2" stroke-linecap="round"/>
+  <line x1="170" y1="73" x2="172" y2="53" stroke="#757575" stroke-width="2" stroke-linecap="round"/>
+  <line x1="180" y1="74" x2="183" y2="54" stroke="#757575" stroke-width="2" stroke-linecap="round"/>
+  <line x1="190" y1="77" x2="194" y2="57" stroke="#757575" stroke-width="2" stroke-linecap="round"/>
+  <line x1="200" y1="80" x2="205" y2="60" stroke="#757575" stroke-width="2" stroke-linecap="round"/>
+  <!-- Horizontal stripe -->
+  <rect x="120" y="95" width="60" height="20" rx="10" fill="#C9A94E" opacity="0.5" transform="rotate(-5,150,105)"/>
+  <rect x="115" y="140" width="70" height="15" rx="7" fill="#C9A94E" opacity="0.4" transform="rotate(-5,150,147)"/>
+  <rect x="125" y="200" width="50" height="12" rx="6" fill="#C9A94E" opacity="0.4" transform="rotate(-5,150,206)"/>
+  <!-- Text -->
+  <text x="150" y="270" font-family="Georgia, serif" font-size="12" fill="#999" text-anchor="middle">Wool Scarf</text>
+</svg>
